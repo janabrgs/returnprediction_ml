@@ -1,0 +1,16 @@
+# Vertrauliche Daten
+*Rohdaten*
+*Data*
+*.csv
+*.xlsx
+
+# Modelle
+*.pkl
+*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Präsentationen
+*.pptx
